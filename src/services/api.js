@@ -104,10 +104,8 @@ export async function getConnection() {
     return {
       online: result.online,
       lastSeen: result.lastSeen,
-      relays: result.relays || {
-        1: { on: false, at: null },
-        2: { on: false, at: null }
-      }
+      // Hanya satu relay fisik: channel 1 = Stop Kontak
+      relays: result.relays || { 1: { on: false, at: null } }
     };
   } catch (error) {
     console.error('[API] getConnection error:', error);

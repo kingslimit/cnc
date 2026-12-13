@@ -17,8 +17,8 @@ const char* TOPIC_RELAY_STATUS = "cnc/relay/status";
 // ====== Pin ======
 #define PZEM_RX_PIN 16   // ke TX PZEM
 #define PZEM_TX_PIN 17   // ke RX PZEM
-#define RELAY_1_PIN 26   // Channel 1 (Lampu)
-#define RELAY_2_PIN 27   // Channel 2 (Kipas, opsional)
+#define RELAY_1_PIN 26   // Channel 1 - Stop Kontak (satu-satunya relay terpasang)
+#define RELAY_2_PIN 27   // Channel 2 - tidak terpasang (tidak dipakai web)
 
 // Relay aktif HIGH (ubah jika modul relay Anda aktif LOW)
 #define RELAY_ON  HIGH
